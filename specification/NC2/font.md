@@ -6,7 +6,7 @@
 
 ### <a name ="font">フォント
 
-![font](images/font.png)
+![font](specification/NC2/images/font.png)
 
 指定範囲のフォント（font-family）を指定する。  
 HTMLタグの style属性に *font-family* を指定することで実装。  
@@ -41,7 +41,7 @@ HTMLタグの style属性に *font-family* を指定することで実装。
 
 ### <a name ="font-size">フォントサイズ
 
-![font](images/font-size.png)
+![font](specification/NC2/images/font-size.png)
 
 指定範囲のフォント（font-size）を指定する。  
 HTMLタグの style属性に *font-size* を指定することで実装。
