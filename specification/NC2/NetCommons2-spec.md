@@ -27,11 +27,12 @@ NetComoons2 の WYISIWYG画面
     ![clear-format](images/clear-format.png)アイコンによる指定された書式の削除を行う機能。
 * 元に戻す・やり直し  
     ![undo-redo](images/undo-redo.png)アイコンによる。undo / redo 機能
-* [左寄せ / 中央寄せ / 右寄せ](左寄せ / 中央寄せ / 右寄せ)
-* [番号付き箇条書き](番号付き箇条書き)
-* [箇条書き](箇条書き)
-* [インデントの増減](インデントの増減)
-* [引用](引用)
+* 書式の設定
+    * [左寄せ / 中央寄せ / 右寄せ](format#align)
+    * [番号付き箇条書き](format#itemization)
+    * [箇条書き](format#itemization)
+    * [インデントの増減](format#indent)
+    * [引用](format#quote)
 * [表](表)
 * [罫線](罫線)
 * [スマイルマーク](スマイルマーク)
