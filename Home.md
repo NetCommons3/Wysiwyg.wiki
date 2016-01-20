@@ -1,1 +1,3 @@
-Welcome to the Wysiwyg wiki!
+
+* 仕様
+  * [NetCommons2 の WYSIWYG仕様](specification/NC2/NetCommons2-spec.md)
