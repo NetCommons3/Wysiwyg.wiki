@@ -12,7 +12,10 @@
 HTMLタグの style属性に *font-family* を指定することで実装。  
 フォント、フォントサイズの指定によっては fontタグでの実装も。
 
-設定フォント：
+#### 設定フォント
+
+フォントの指定は webapp/language/{lang名}/lang_common.js の
+**fontname** の指定で定義される。
 
 * MS Pゴシック:  
   ＭＳ Ｐゴシック', Osaka, sans-serif;
@@ -36,7 +39,6 @@ HTMLタグの style属性に *font-family* を指定することで実装。
   courier new', courier, monospace;
 
 
-
 ### <a name ="font-size">フォントサイズ
 
 ![font](images/font-size.png)
@@ -44,7 +46,11 @@ HTMLタグの style属性に *font-family* を指定することで実装。
 指定範囲のフォント（font-size）を指定する。  
 HTMLタグの style属性に *font-size* を指定することで実装。
 
-設定サイズ：  
+#### 設定フォントサイズ
+
+フォントの指定は webapp/language/{lang名}/lang_common.js の
+**fontsize** の指定で定義される。
+
 以下数値をそのまま *font-size:* へ指定している。
 
 * 8pt
