@@ -23,7 +23,8 @@ NetComoons2 の WYISIWYG画面
 * カラーピッカー
     * [文字色](color-picker)
     * [背景色](color-picker)
-* [書式の削除](書式の削除)
+* 書式の削除  
+    ![clear-format](images/clear-format.png)アイコンによる指定された書式の削除を行う機能。
 * [undo / redo](undo / redo)
 * [左寄せ / 中央寄せ / 右寄せ](左寄せ / 中央寄せ / 右寄せ)
 * [番号付き箇条書き](番号付き箇条書き)
