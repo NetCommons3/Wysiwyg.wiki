@@ -34,7 +34,7 @@ NetComoons2 の WYISIWYG画面
     * [インデントの増減](format#indent)
     * [引用](format#quote)
 * [表](table)
-* [罫線](罫線)
+* [罫線](format#hr)
 * [スマイルマーク](スマイルマーク)
 * [TeX](TeX)
 * [URL / URL削除](URL / URL削除)

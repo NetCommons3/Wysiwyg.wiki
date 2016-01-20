@@ -32,3 +32,8 @@ styleの指定を行う。それぞれ
 ### <a name="quote">引用
 
 *&lt;blockquote class="quote"&gt;* タグの適用
+
+
+### <a name="hr">罫線
+
+*&lt;hr  style="width:100%;height:2px;" /&gt;* の挿入
