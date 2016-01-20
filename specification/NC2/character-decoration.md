@@ -4,7 +4,7 @@
 仕様
 ----
 
-![character-decoration](images/character-decoration.png)
+![character-decoration](specification/NC2/images/character-decoration.png)
 
 それぞれ指定の文字に対してHTMLタグの適用を行う。
 
