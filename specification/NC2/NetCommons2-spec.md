@@ -6,7 +6,7 @@ NetCommons WYSIWYG仕様
 
 NetComoons2 の WYISIWYG画面
 
-![NetCommons2のWYSIWYG](images/nc2-wysiwyg.png)
+![NetCommons2のWYSIWYG](specification/NC2/images/nc2-wysiwyg.png)
 
 ### 機能一覧
 
@@ -24,9 +24,9 @@ NetComoons2 の WYISIWYG画面
     * [文字色](color-picker)
     * [背景色](color-picker)
 * 書式の削除  
-    ![clear-format](images/clear-format.png)アイコンによる指定された書式の削除を行う機能。
+    ![clear-format](specification/NC2/images/clear-format.png)アイコンによる指定された書式の削除を行う機能。
 * 元に戻す・やり直し  
-    ![undo-redo](images/undo-redo.png)アイコンによる。undo / redo 機能
+    ![undo-redo](specification/NC2/images/undo-redo.png)アイコンによる。undo / redo 機能
 * 書式の設定
     * [左寄せ / 中央寄せ / 右寄せ](format#align)
     * [番号付き箇条書き](format#itemization)
