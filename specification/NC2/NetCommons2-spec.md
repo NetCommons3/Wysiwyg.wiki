@@ -20,8 +20,9 @@ NetComoons2 の WYISIWYG画面
     * [取り消し線](character-decoration#strike-through)
     * [下付き](character-decoration#subscript)
     * [上付き](character-decoration#superscript)
-* [文字カラー](文字カラー)
-* [背景色](背景色)
+* カラーピッカー
+    * [文字色](color-picker)
+    * [背景色](color-picker)
 * [書式の削除](書式の削除)
 * [undo / redo](undo / redo)
 * [左寄せ / 中央寄せ / 右寄せ](左寄せ / 中央寄せ / 右寄せ)
