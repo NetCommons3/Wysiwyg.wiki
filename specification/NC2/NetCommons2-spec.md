@@ -10,8 +10,8 @@ NetComoons2 の WYISIWYG画面
 
 ### 機能一覧
 
-* [フォント](font)
-* [フォントサイズ](font)
+* [フォント](font#font)
+* [フォントサイズ](font#font-size)
 * [見出し・段落](style)
 * [ボールド](ボールド)
 * [イタリック](イタリック)

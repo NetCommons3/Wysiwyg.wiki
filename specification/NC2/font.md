@@ -4,7 +4,7 @@
 仕様
 ----
 
-### フォント
+### <a name ="font">フォント
 
 ![font](images/font.png)
 
@@ -37,7 +37,7 @@ HTMLタグの style属性に *font-family* を指定することで実装。
 
 
 
-### フォントサイズ
+### <a name ="font-size">フォントサイズ
 
 ![font](images/font-size.png)
 
