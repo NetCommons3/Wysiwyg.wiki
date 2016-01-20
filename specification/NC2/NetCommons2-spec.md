@@ -37,7 +37,7 @@ NetComoons2 の WYISIWYG画面
 * [表](table)
 * [スマイルマーク](smile-mark)
 * [TeX](TeX)
-* [URL / URL削除](URL / URL削除)
+* [URL / URL削除](url)
 * [zip圧縮](zip圧縮)
 * [動画](動画)
 * [アマゾン](アマゾン)
