@@ -17,13 +17,25 @@ TinyMCEでは localize機能をもともと実装されている。
 [Localize TinyMCE](https://www.tinymce.com/docs/get-started/localize-your-language/)
 
 
+### NC3実装方法
+
+* WYSIWYG呼び出しは NetCommonsプラグイン中の NetCommonsFormHelper::wysiwyg() メソッドによる
+* 現在、NetCommonsプラグイン中の webroot/js/wysiwyg.js を読み込んでいるようだが、この読み込みは WYSIWYGプラグインで受け持つ(または、wysiwyg.js の配置は)
+* NetCommonsプラグインでは wysiwyg() メソッド呼び出しのみが残る
+
+
+### 確認点
+
+* [ ] tinymce の読み込みは NetCommons3 本体で行うのか、Wysiwygプラグインで行うのか
+
+
+
 機能一覧
 --------
 
 ### TinyMCE基本機能からの実装
 
-* フォント
-* フォントサイズ
+* フォント・フォントサイズ
 * 見出し・段落
 * 文字装飾
 * 書式
@@ -36,6 +48,8 @@ TinyMCEでは localize機能をもともと実装されている。
 
 
 ### TinyMCE機能の拡張が必要な機能
+
+一部の実装については TinyMCE の機能が利用できたり、流用出来たりしそうな機能。  
 
 * 動画
 * 画像  
