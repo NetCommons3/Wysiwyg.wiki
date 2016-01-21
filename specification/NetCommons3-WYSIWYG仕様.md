@@ -16,6 +16,12 @@ NetCommons3 WYSIWYG仕様
 TinyMCEでは localize機能をもともと実装されている。  
 [Localize TinyMCE](https://www.tinymce.com/docs/get-started/localize-your-language/)
 
+* 英語
+* 日本語
+
+の環境を用意する。
+(CakePHPの Config.lang(?)の設定値を読みこんで言語の切替を行えるようにする。)
+
 
 ### NC3実装方法
 
@@ -24,9 +30,15 @@ TinyMCEでは localize機能をもともと実装されている。
 * NetCommonsプラグインでは wysiwyg() メソッド呼び出しのみが残る
 
 
+    WYSIWYG側で element を用意して scriptを読み込ませる。
+    NetCommonsFormHelperはそれを呼び出すことで wysisyg実装を行う。
+        --> NetCommonsFormHelperの修正は pull request で OK。
+
+
 ### 確認点
 
-* [ ] tinymce の読み込みは NetCommons3 本体で行うのか、Wysiwygプラグインで行うのか
+* [x] tinymce の読み込みは NetCommons3 本体で行うのか、Wysiwygプラグインで行うのか  
+  ➜ NetCcommons3本体でOK。tex利用予定の mathjax はどうするか要検討。
 
 
 
