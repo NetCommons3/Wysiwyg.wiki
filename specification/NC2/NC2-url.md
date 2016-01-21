@@ -6,7 +6,7 @@ URL・リンク
 
 ### URLの挿入
 
-![link](images/link.png)
+![link](specification/NC2/images/link.png)
 
 * URL
 * タイトル(title要素)

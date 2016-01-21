@@ -6,21 +6,21 @@
 
 ## テーブルの挿入
 
-![テーブルの挿入](images/table.png)
+![テーブルの挿入](specification/NC2/images/table.png)
 
 縦 x 横 の行列数を指定した *table* タグを挿入する
 
 
 ## 表に対する設定
 
-![テーブル設定](images/table-settings.png)
+![テーブル設定](specification/NC2/images/table-settings.png)
 
 挿入済みの表（テーブル）に対しての設定。
 
 ### 表のプロパティ  
 
 * 表プロパティ  
-  ![表プロパティ](images/table-property-01.png)
+  ![表プロパティ](specification/NC2/images/table-property-01.png)
   * 水平方向の配置
   * 垂直方向の配置
   * width, height
@@ -36,7 +36,7 @@
   * 要約
 
 * 行・列・セルプロパティ  
-  ![行列セルプロパティ](images/table-property-02.png)
+  ![行列セルプロパティ](specification/NC2/images/table-property-02.png)
   * 水平方向の配置
   * 垂直方向の配置
   * width, height

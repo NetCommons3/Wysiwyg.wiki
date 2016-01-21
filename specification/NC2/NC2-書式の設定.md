@@ -4,7 +4,7 @@
 仕様
 ----
 
-![format](images/format.png)
+![format](specification/NC2/images/format.png)
 
 それぞれ指定の書式に対してHTMLタグの適用を行う。
 

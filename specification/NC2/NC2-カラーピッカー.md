@@ -4,7 +4,7 @@
 仕様
 ----
 
-![color-picker](images/color-picker.png)
+![color-picker](specification/NC2/images/color-picker.png)
 
 円形の **カラースライダ** と
 **カラーフィールド** による色の指定を行う。

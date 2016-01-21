@@ -4,7 +4,7 @@
 仕様
 ----
 
-![movie](images/movie.png)
+![movie](specification/NC2/images/movie.png)
 
 youtubeの埋め込みコードを挿入することでの実装。  
 iframeの埋め込みをそのまま行う。

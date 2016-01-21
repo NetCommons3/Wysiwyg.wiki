@@ -6,7 +6,7 @@
 
 ### 画像アップロード
 
-![file](images/file.png)
+![file](specification/NC2/images/file.png)
 
 * ファイル選択
 
