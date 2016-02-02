@@ -11,7 +11,9 @@ NetCommons3 WYSIWYG仕様
 * 顔文字／アイコン、画像アップロード、ファイル添付については既存プラグインと連携を行う。
 
 
-### [言語について](https://github.com/NetCommons3/Wysiwyg/issues/1)
+### 言語について
+
+Issue: [#1 言語について](https://github.com/NetCommons3/Wysiwyg/issues/1)
 
 TinyMCEでは localize機能をもともと実装されている。  
 [Localize TinyMCE](https://www.tinymce.com/docs/get-started/localize-your-language/)
