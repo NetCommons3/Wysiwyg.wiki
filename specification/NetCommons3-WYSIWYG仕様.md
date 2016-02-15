@@ -27,14 +27,7 @@ TinyMCEでは localize機能をもともと実装されている。
 
 ### NC3実装方法
 
-* WYSIWYG呼び出しは NetCommonsプラグイン中の NetCommonsFormHelper::wysiwyg() メソッドによる
-* 現在、NetCommonsプラグイン中の webroot/js/wysiwyg.js を読み込んでいるようだが、この読み込みは WYSIWYGプラグインで受け持つ(または、wysiwyg.js の配置は)
-* NetCommonsプラグインでは wysiwyg() メソッド呼び出しのみが残る
-
-
-    WYSIWYG側で element を用意して scriptを読み込ませる。
-    NetCommonsFormHelperはそれを呼び出すことで wysisyg実装を行う。
-        --> NetCommonsFormHelperの修正は pull request で OK。
+Issue: [#2 WYSIWYGの呼び出しの実装](https://github.com/NetCommons3/Wysiwyg/issues/2)
 
 
 ### 確認点
@@ -49,6 +42,8 @@ TinyMCEでは localize機能をもともと実装されている。
 
 ### TinyMCE基本機能からの実装
 
+Issue: [#3 TinyMCE基本機能部分の実装](https://github.com/NetCommons3/Wysiwyg/issues/3)
+
 * フォント・フォントサイズ
 * 見出し・段落
 * 文字装飾
@@ -60,21 +55,25 @@ TinyMCEでは localize機能をもともと実装されている。
 * HTMLソース表示
 * プレビュー
 
+### TinyMCE外観の変更
+
+Issue: [#4 TinyMCEの外観を NC3標準に合わせる対応](https://github.com/NetCommons3/Wysiwyg/issues/4)
+
 
 ### TinyMCE機能の拡張が必要な機能
 
 一部の実装については TinyMCE の機能が利用できたり、流用出来たりしそうな機能。  
 
-* 動画
-* 画像  
+* Issue: [#5 動画(YouTube)を挿入する](https://github.com/NetCommons3/Wysiwyg/issues/5)
+* Issue: [#6 画像を挿入する](https://github.com/NetCommons3/Wysiwyg/issues/6)  
   画像アップロードを NC3プラグインと連携
-* 絵文字・顔文字・アイコン  
+* Issue: [#7 絵文字・顔文字・アイコンを挿入する](https://github.com/NetCommons3/Wysiwyg/issues/7)  
   TinyMCEの機能と結合など可能か
-* カラーピッカー  
+* Issue: [#8 カラーピッカー機能をNC3のカラーピッカーに変更する](https://github.com/NetCommons3/Wysiwyg/issues/8)  
   NC2ベースのものと、TinyMCEのものの比較検討。ACさん実装のカラーピッカー。
-
+* Issue: [#11 添付ファイル（ファイルへのリンク）を挿入する](https://github.com/NetCommons3/Wysiwyg/issues/11)
 
 ### 独自TinyMCE用プラグイン開発
 
-* TeX
-* 書籍検索
+* Issue: [#9 Tex（数式）を挿入する](https://github.com/NetCommons3/Wysiwyg/issues/9)
+* Issue: [#10 書籍検索から書籍へのリンクを挿入する](https://github.com/NetCommons3/Wysiwyg/issues/10)
